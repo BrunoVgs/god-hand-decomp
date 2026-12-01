@@ -50713,3 +50713,10 @@ pl00_CkSubScreenOrForced = 0x0012BAF0; // type:func
 cObj_isStepActive = 0x001C2328; // type:func
 SfdHn_acceptsRequest = 0x00353348; // type:func
 cRoomJump_findRecord = 0x002BEAA8; // type:func
+
+// Matched actor-slot ordering and busy-wait entries.
+func_001EC388 = 0x001EC388; // type:func
+func_002F4290 = 0x002F4290; // type:func
+func_003312B8 = 0x003312B8; // type:func
+func_00333FD8 = 0x00333FD8; // type:func
+func_0036DCE8 = 0x0036DCE8; // type:func
